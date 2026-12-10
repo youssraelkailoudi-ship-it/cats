@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Monde des Chats</title>
+    <style>
+        body {
+            background-color: #f4f4f4;
+            color: #222222;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .header {
+            background-color: #333333;
+            color: #ffffff;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .menu {
+            margin-top: 15px;
+        }
+
+        .menu a {
+            color: #ffffff;
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: bold;
+        }
+
+        .menu a:hover {
+            text-decoration: underline;
+        }
+
+        .content {
+            width: 80%;
+            margin: 20px auto;
+        }
+
+        .section {
+            background-color: #ffffff;
+            border: 1px solid #cccccc;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            color: #333333;
+        }
+
+        img {
+            width: 300px;
+            border: 2px solid #333333;
+            margin-top: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th, td {
+            border: 1px solid #999999;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #e0e0e0;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        textarea {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #aaaaaa;
+            margin-top: 5px;
+        }
+
+        input[type="submit"] {
+            background-color: #333333;
+            color: #ffffff;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #555555;
+        }
+
+        .footer {
+            background-color: #333333;
+            color: #ffffff;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Monde des Chats</h1>
+        <p>Site d'information sur les chats (HTML &amp; CSS)</p>
+        <div class="menu">
+            <a href="#presentation">Présentation</a>
+            <a href="#races">Races</a>
+            <a href="#alimentation">Alimentation</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </div>
+
+    <div class="content">
+
+        <div id="presentation" class="section">
+            <h2>Présentation des chats</h2>
+            <p>Le chat est un animal domestique très apprécié. Il est calme, propre et aime passer du temps avec sa famille.</p>
+            <img src="https://images.unsplash.com/photo-1495360010541-f48722b34f7d?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Chat domestique">
+        </div>
+
+        <div id="races" class="section">
+            <h2>Quelques races de chats</h2>
+            <ul>
+                <li><strong>Persan :</strong> poil long et caractère calme.</li>
+                <li><strong>Siamois :</strong> yeux bleus et caractère joueur.</li>
+                <li><strong>British Shorthair :</strong> corps rond et poil court.</li>
+            </ul>
+        </div>
+
+        <div id="alimentation" class="section">
+            <h2>Alimentation selon l'âge</h2>
+            <table>
+                <tr>
+                    <th>Âge</th>
+                    <th>Type de nourriture</th>
+                    <th>Repas par jour</th>
+                </tr>
+                <tr>
+                    <td>Chaton</td>
+                    <td>Nourriture spéciale chaton</td>
+                    <td>3 à 4 repas</td>
+                </tr>
+                <tr>
+                    <td>Chat adulte</td>
+                    <td>Croquettes et eau fraîche</td>
+                    <td>2 repas</td>
+                </tr>
+                <tr>
+                    <td>Chat senior</td>
+                    <td>Nourriture facile à digérer</td>
+                    <td>2 petits repas</td>
+                </tr>
+            </table>
+        </div>
+
+        <div id="contact" class="section">
+            <h2>Formulaire de contact</h2>
+            <form>
+                <label for="nom">Nom :</label><br>
+                <input type="text" id="nom" name="nom"><br><br>
+
+                <label for="email">Email :</label><br>
+                <input type="email" id="email" name="email"><br><br>
+
+                <label for="message">Message :</label><br>
+                <textarea id="message" name="message" rows="4" cols="30"></textarea><br><br>
+
+                <input type="submit" value="Envoyer">
+            </form>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <p>Projet HTML et CSS - Monde des Chats</p>
+    </div>
+
+</body>
+</html>
